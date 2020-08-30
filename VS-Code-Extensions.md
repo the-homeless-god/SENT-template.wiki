@@ -14,3 +14,7 @@
 - [Svelte for VS Code](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode)
 - [Svelte Type Checker](https://marketplace.visualstudio.com/items?itemName=halfnelson.svelte-type-checker-vscode)
 - [TypeScript UML](https://marketplace.visualstudio.com/items?itemName=myxvisual.vscode-ts-uml)
+
+## Note
+
+Opening of [Workspace](https://github.com/Zimtir/SENT-template/blob/master/template.code-workspace) will provide a list of extensions described above
