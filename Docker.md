@@ -33,8 +33,8 @@ _Provides automatic deploy to Docker Hub on each push to master_
 
 **Note:**
 
-_You need provide and fill in **DOCKER_USERNAME** and **DOCKER_PASSWORD** to [Secrets](https://github.com/Zimtir/SENT-template/settings/secrets)
-_
+You need provide and fill in **DOCKER_USERNAME** and **DOCKER_PASSWORD** to [Secrets](https://github.com/Zimtir/SENT-template/settings/secrets)
+
 
 Deploy to [Docker Hub](https://hub.docker.com/repository/docker/9e3u2f0b1/sent-template) will not work without these secrets
 
