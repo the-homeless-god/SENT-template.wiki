@@ -1,1 +1,3 @@
-Welcome to the SENT-template wiki!
+## Welcome aboard!
+
+#### Start from [Installation wiki](https://github.com/Zimtir/SENT-template/wiki/Installation)
