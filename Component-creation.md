@@ -8,6 +8,62 @@
   - Component.scss / Component.css (style of component)
   - Component.spec.ts (tests for Component.utils.ts)
 
+- Order of imports/export (ASC sorting)
+
+  - export props
+  - Svelte-library imports
+  - External libraries
+  - Type .ts
+  - Logic .ts
+  - Logic .js
+  - Components .svelte
+  - Style .scss/.css
+  - local variables
+  - local functions
+  - Svelte lifecycle hooks
+
+example:
+
+```typescript
+  export let description:string
+  export let uuid:string
+
+  import { onMount } from 'svelte'
+  import { writable, Writable } from 'svelte/store'
+
+  import _ from 'lodash'
+  import fetch from 'cross-env'
+  
+  import type Post from '../../interfaces/post.interface'
+
+  import Request from '../../classes/request'
+  import { HOST } from '../../helpers/environment.helper'
+  import { loggerWithDate } from '../../helpers/logger.helper'
+
+  import Content from '../../components/content/Content.svelte'
+  import GlobalHeader from '../../components/header/GlobalHeader.svelte'
+  import Header from '../../components/header/Header.svelte'
+
+  import './Style.css'
+  import './Style.scss'
+
+  const store: Writable<boolean> = writable(false)
+  
+  const isDisabled = () => !$store
+  const isEnabled = () => $store
+
+  onDestroy(() => {
+    if (isDisabled()) {
+      console.log('disabled')
+    })
+  })
+
+  onMount(() => {
+    if (isEnabled()) {
+      console.log('enabled')
+    }
+  })
+```
 ### Create a component
 
 ```html
