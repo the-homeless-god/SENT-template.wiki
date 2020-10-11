@@ -10,6 +10,7 @@
 - [Express.js](https://www.npmjs.com/package/express)
 - [Fontello](http://fontello.com/)
 - [GitHub Actions](https://docs.github.com/en/actions)
+- [Helmet](https://helmetjs.github.io/)
 - [Husky](https://github.com/typicode/husky)
 - [Lint staged](https://github.com/okonet/lint-staged)
 - [Node.js](https://nodejs.org/en/)
