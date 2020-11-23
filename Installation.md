@@ -1,5 +1,19 @@
 # Installation
 
+## When you just cloned current repo
+
+```shell
+npm install && npm run dev
+```
+
+or
+
+```shell
+npm install && npm run build
+```
+
+These steps requires to create `@sapper/server` and `@sapper/app` types in src/node_modules
+
 ## Make a repository based on SENT-template
 
 ```shell
